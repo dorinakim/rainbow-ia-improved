@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon/zoom">
+<path id="Vector" d="M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z" stroke-width="2" stroke="#222222"/>
+<g id="Vector_2">
+<path d="M12.5 12.5L18 18Z" fill="black"/>
+<path d="M12.5 12.5L18 18" stroke-width="2.4" stroke-linecap="round" stroke="#222222"/>
+</g>
+<g id="Vector_3">
+<path d="M5 8H11ZM8 5V11Z" fill="black"/>
+<path d="M5 8H11M8 5V11" stroke-width="1.6" stroke="#222222"/>
+</g>
+</g>
+</svg>
