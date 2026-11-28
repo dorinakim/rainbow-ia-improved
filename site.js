@@ -50,7 +50,8 @@ function showResults(title, results) {
       const entry = document.createElement("li");
       const link = document.createElement("a");
       link.textContent = result.title;
-      link.href = result.url || articleUrl(result);
+      // news.html에서는 기사 검색 결과도 상세페이지로 연결하지 않습니다.
+      if (result.url || page !== "news") link.href = result.url || articleUrl(result);
       entry.append(link);
       if (result.tags) {
         const detail = document.createElement("span");
@@ -127,7 +128,8 @@ for (const [id, href] of Object.entries({
   "77:199": "news.html", "84:220": "news.html",
 })) hit(node(id), href, node(id)?.nextElementSibling?.textContent.trim() || "더 보기");
 
-for (const entry of entries.filter(item => item.page === page)) {
+// 새 소식 목록(news.html)의 기사는 상세페이지가 아직 없으므로 링크를 걸지 않습니다.
+for (const entry of entries.filter(item => item.page === page && page !== "news")) {
   const href = articleUrl(entry);
   linkText(node(entry.id), href);
   if (entry.photo) hit(node(entry.photo), href, entry.title);
